@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "LGPL-3.0-or-later"
+issueTrackerURL = "https://github.com/Earthcomputer/clientcommands/issues"
+
+[[mods]]
+modId = "clientcommands"
+version = "${version}"
+displayName = "Client Commands"
+description = "Useful client-side commands"
+authors = "Earthcomputer"
+credits = "cortex, haykam, xpple"
+logoFile = "assets/clientcommands/icon.png"
+displayURL = "https://earthcomputer.net/"
+
+[[mixins]]
+config = "mixins.clientcommands.json"
+
+[[accessTransformers]]
+file = "META-INF/accesstransformer.cfg"
+
+[[dependencies.clientcommands]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoversion},)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.clientcommands]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${mcversion}]"
+ordering = "NONE"
+side = "CLIENT"
